@@ -1,0 +1,13 @@
+# FastAPI Patient Registration System Backend
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy[asyncio]==2.0.23
+psycopg[binary]==3.1.12
+alembic==1.13.0
+pydantic[email]==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+httpx==0.25.2
+pytest==7.4.3
+pytest-asyncio==0.21.1
+python-multipart==0.0.6
